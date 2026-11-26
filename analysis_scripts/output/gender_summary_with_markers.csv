@@ -1,0 +1,62 @@
+variable,Male,Female
+Age (years),61.0 (SD 16.7),59.2 (SD 17.0)
+BMI (kg/m^2),27.0 (SD 4.7)+,26.8 (SD 5.1)++
+Diastolic BP (mmHg),79.3 (SD 14.4)+++,76.3 (SD 8.7)+++
+Systolic BP (mmHg),139.2 (SD 21.1)+++,130.9 (SD 19.5)+++
+ALAT (U/L),31.9 (SD 18.4)++,25.0 (SD 17.7)+++
+ASAT (U/L),26.4 (SD 13.8)++,25.5 (SD 21.1)+++
+CRP (mg/L),3.8 (SD 5.9)+++,8.2 (SD 17.5)+++
+Cholesterol (mmol/L),4.5 (SD 1.4)+++,5.1 (SD 1.2)+++
+GGT (U/L),61.1 (SD 101.0)++,40.9 (SD 70.2)+++
+Glucose (mmol/L),6.6 (SD 2.3)++,6.0 (SD 2.0)+++
+HDL cholesterol (mmol/L),1.2 (SD 0.3)+++,1.5 (SD 0.4)+++
+Hemoglobin (mmol/L),9.0 (SD 1.3)+,8.1 (SD 1.1)++
+Potassium (mmol/L),4.3 (SD 0.4)+,4.2 (SD 0.5)++
+Creatinine (µmol/L),97.0 (SD 46.6)+,78.7 (SD 40.9)++
+LDH (U/L),227.8 (SD 71.2)++,231.3 (SD 82.1)+++
+LDL cholesterol (mmol/L),2.5 (SD 1.1)+++,2.9 (SD 1.1)+++
+Leukocytes (x10^9/L),8.1 (SD 6.7)++,7.7 (SD 3.2)++
+MCH (fmol),1.9 (SD 0.2)++,1.8 (SD 0.1)+++
+MCHC (mmol/L),20.3 (SD 0.8)++,20.1 (SD 0.8)+++
+MCV (fL),91.3 (SD 8.1)++,90.4 (SD 6.0)+++
+Sodium (mmol/L),140.0 (SD 2.6)++,140.1 (SD 2.6)++
+TSH (mIU/L),3.5 (SD 11.2)+++,2.1 (SD 1.7)+++
+Triglycerides (mmol/L),2.1 (SD 1.3)+++,1.8 (SD 1.4)+++
+Platelets (x10^9/L),239.6 (SD 113.3)++,279.8 (SD 82.2)++
+eGFR (CKD-EPI),74.1 (SD 19.0)+,73.6 (SD 20.4)++
+Infarction (binary injury class),0.1 (SD 0.3),0.1 (SD 0.3)
+ST deviation index anterior (arb. units),100.8 (SD 81.1),56.6 (SD 46.5)
+ST deviation index inferior (arb. units),42.7 (SD 35.7),32.5 (SD 24.5)
+ST deviation index lateral (arb. units),39.0 (SD 27.8),25.8 (SD 15.2)
+T morphology score anterior (arb. units),838.0 (SD 539.1),565.3 (SD 389.7)
+T morphology score inferior (arb. units),459.3 (SD 321.2),480.6 (SD 316.1)
+T morphology score lateral (arb. units),398.6 (SD 251.8),382.4 (SD 210.4)
+Regional ischemia anterior (arb. units),294.4 (SD 269.1),204.6 (SD 214.1)
+Regional ischemia inferior (arb. units),132.7 (SD 102.8),130.1 (SD 104.0)
+Regional ischemia lateral (arb. units),134.8 (SD 92.5),122.2 (SD 71.1)
+predicted_risk,0.2 (SD 0.1),0.2 (SD 0.1)
+missing_fraction,0.5 (SD 0.2),0.5 (SD 0.2)
+Order_Ok,1.0 (SD 0.0)+++,1.0 (SD nan)+++
+Verrichting_Ok,1.0 (SD 0.0)+++,1.0 (SD 0.0)+++
+Ver_Rad_MRI_PET_SPECT,1.0 (SD 0.0)+++,1.0 (SD 0.0)+++
+Ver_Rad_CT,1.0 (SD 0.0)+++,1.0 (SD 0.0)+++
+CT_rapport,1.0 (SD 0.0)+++,1.0 (SD 0.0)+++
+MRI_order,1.0 (SD 0.0)+++,1.0 (SD 0.0)+++
+CT_order,1.0 (SD 0.0)+++,1.0 (SD nan)+++
+Long_rad_waitinglist,nan (SD nan)+++,nan (SD nan)+++
+CT_Bram,1.0 (SD 0.0)++,1.0 (SD 0.0)++
+Label,0.3 (SD 0.5),0.4 (SD 0.5)
+CT_based_CAD,0.9 (SD 0.3)+++,0.8 (SD 0.4)+++
+cacs_zero,0.1 (SD 0.4)+++,0.2 (SD 0.4)+++
+cacs_mean,873.5 (SD 1637.2)+++,329.7 (SD 565.5)+++
+macro_stenosis,0.5 (SD 0.5)+++,0.5 (SD 0.5)+++
+macro_stenosegraad,0.5 (SD 0.6)+++,0.0 (SD 0.0)+++
+macro_cadrads,0.6 (SD 0.5)+++,0.3 (SD 0.5)+++
+macro_mesa,0.7 (SD 0.5)+++,0.9 (SD 0.3)+++
+text_model_proba,0.5 (SD 0.5)++,0.5 (SD 0.4)++
+pred_label,0.4 (SD 0.5),0.3 (SD 0.5)
+
++ = Data missing for 60-70% of the records
+++ = Data missing for 70-80% of the records
++++ = Data missing for > 80% of the records
+(unmarked) = Data missing for < 5% of the records

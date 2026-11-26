@@ -1,0 +1,36 @@
+,column,label,TN_median,FP_median,TN_n,FP_n,effect_size_r,p_value,p_adjusted,significant
+0,Age,Age (years),63.00 (IQR 50.00 – 73.00),66.00 (IQR 57.00 – 78.50),193,99,-0.17,0.019883617060776466,0.696,False
+1,BMI,BMI (kg/m^2),24.40 (IQR 23.80 – 25.65),26.30 (IQR 23.30 – 30.90),3,93,-0.25,0.46750424654799005,1.0,False
+2,DiastolicBP,Diastolic BP (mmHg),72.00 (IQR 71.50 – 82.50),79.00 (IQR 70.00 – 87.00),3,41,-0.07,0.8521265580401983,1.0,False
+3,SystolicBP,Systolic BP (mmHg),142.00 (IQR 136.00 – 148.00),137.00 (IQR 123.00 – 152.00),3,41,0.14,0.7094648310819369,1.0,False
+4,ALAT,ALAT (U/L),27.50 (IQR 18.25 – 37.00),25.50 (IQR 18.00 – 46.75),42,30,-0.09,0.5109325708523205,1.0,False
+5,ASAT,ASAT (U/L),21.50 (IQR 17.00 – 24.00),26.00 (IQR 18.50 – 40.50),38,27,-0.2,0.16772618212882362,1.0,False
+6,CRP,CRP (mg/L),1.10 (IQR 0.50 – 6.10),0.75 (IQR 0.50 – 5.33),15,22,0.06,0.7672884419713882,1.0,False
+7,Cholesterol,Cholesterol (mmol/L),4.30 (IQR 3.50 – 5.50),4.30 (IQR 3.80 – 5.00),29,17,0.0,1.0,1.0,False
+8,GGT,GGT (U/L),28.00 (IQR 20.75 – 54.00),36.50 (IQR 27.25 – 56.50),40,30,-0.16,0.2470114479398774,1.0,False
+9,Glucose,Glucose (mmol/L),6.00 (IQR 5.20 – 7.40),6.05 (IQR 5.40 – 7.00),47,38,-0.01,0.9189966900134905,1.0,False
+10,HDL Cholesterol,HDL cholesterol (mmol/L),1.20 (IQR 1.00 – 1.30),1.30 (IQR 1.00 – 1.50),29,17,-0.07,0.6960298662787845,1.0,False
+11,Hemoglobine,Hemoglobin (mmol/L),9.30 (IQR 8.50 – 9.90),8.90 (IQR 7.85 – 9.67),55,42,0.14,0.24530022500140036,1.0,False
+12,Kalium,Potassium (mmol/L),4.30 (IQR 4.00 – 4.50),4.30 (IQR 4.00 – 4.70),49,41,-0.05,0.690187188087328,1.0,False
+13,Kreatinine,Creatinine (µmol/L),85.00 (IQR 70.50 – 99.00),86.50 (IQR 71.00 – 103.00),55,44,-0.09,0.4595521923436737,1.0,False
+14,LD,LDH (U/L),203.50 (IQR 179.00 – 224.75),223.00 (IQR 188.00 – 309.00),36,29,-0.2,0.17612287447600683,1.0,False
+15,LDL Cholesterol,LDL cholesterol (mmol/L),2.20 (IQR 1.60 – 3.10),2.20 (IQR 1.85 – 2.40),29,15,0.01,0.9603885686550828,1.0,False
+16,Leucocyten,Leukocytes (x10^9/L),7.40 (IQR 5.70 – 8.40),7.15 (IQR 5.97 – 8.85),49,40,-0.01,0.9572335580082864,1.0,False
+17,MCH,MCH (fmol),1.90 (IQR 1.80 – 2.00),1.80 (IQR 1.80 – 1.90),46,32,0.24,0.059695757958834875,1.0,False
+18,MCHC,MCHC (mmol/L),20.30 (IQR 19.85 – 20.85),20.30 (IQR 19.75 – 20.90),47,32,0.07,0.5858598560594607,1.0,False
+19,MCV,MCV (fL),93.00 (IQR 89.00 – 96.00),89.50 (IQR 86.50 – 93.00),46,32,0.22,0.09388968649704796,1.0,False
+20,Natrium,Sodium (mmol/L),140.00 (IQR 139.00 – 141.75),140.00 (IQR 139.00 – 142.00),46,40,-0.07,0.5480889508708666,1.0,False
+21,TSH,TSH (mIU/L),1.70 (IQR 1.20 – 2.40),2.10 (IQR 1.30 – 3.10),31,13,-0.13,0.5113337013165473,1.0,False
+22,Triglyceriden,Triglycerides (mmol/L),1.55 (IQR 1.40 – 2.38),1.70 (IQR 1.00 – 3.20),28,17,0.04,0.8237121600530527,1.0,False
+23,Trombocyten,Platelets (x10^9/L),220.50 (IQR 194.25 – 260.50),236.50 (IQR 182.50 – 273.50),50,40,-0.1,0.40751262015341094,1.0,False
+24,eGFR (CKD-EPI),eGFR (CKD-EPI),86.00 (IQR 66.00 – 90.00),80.50 (IQR 60.25 – 90.00),55,44,0.12,0.29527504470102683,1.0,False
+25,InjClsInfarction,Infarction (binary injury class),0.00 (IQR 0.00 – 0.00),0.00 (IQR 0.00 – 0.00),188,96,0.01,0.8433311284319718,1.0,False
+26,ST_deviation_index_Anterior,ST deviation index anterior (arb. units),79.56 (IQR 51.94 – 130.50),72.08 (IQR 40.72 – 117.78),188,96,0.1,0.14847789480654924,1.0,False
+27,ST_deviation_index_Inferior,ST deviation index inferior (arb. units),33.46 (IQR 21.54 – 55.25),33.50 (IQR 21.33 – 53.08),186,95,0.0,0.9709086939818812,1.0,False
+28,ST_deviation_index_Lateral,ST deviation index lateral (arb. units),31.30 (IQR 21.67 – 52.88),32.54 (IQR 20.95 – 51.04),188,96,-0.01,0.8629682665312882,1.0,False
+29,T_morphology_score_Anterior,T morphology score anterior (arb. units),754.18 (IQR 466.11 – 1101.49),757.75 (IQR 458.50 – 1182.19),188,96,-0.01,0.8954931567915297,1.0,False
+30,T_morphology_score_Inferior,T morphology score inferior (arb. units),419.13 (IQR 208.67 – 623.92),406.90 (IQR 238.72 – 617.33),188,96,-0.02,0.7757508334370089,1.0,False
+31,T_morphology_score_Lateral,T morphology score lateral (arb. units),399.03 (IQR 201.19 – 606.03),343.92 (IQR 222.10 – 550.59),188,96,0.04,0.5787503413179914,1.0,False
+32,Regional_ischemia_Anterior,Regional ischemia anterior (arb. units),216.90 (IQR 143.31 – 348.52),197.26 (IQR 139.76 – 356.45),188,96,0.03,0.68284767967279,1.0,False
+33,Regional_ischemia_Inferior,Regional ischemia inferior (arb. units),112.79 (IQR 69.23 – 168.94),111.97 (IQR 64.57 – 185.20),188,96,-0.0,0.9616260295821072,1.0,False
+34,Regional_ischemia_Lateral,Regional ischemia lateral (arb. units),115.90 (IQR 75.99 – 180.77),118.41 (IQR 83.51 – 172.84),188,96,-0.01,0.8521756352756551,1.0,False

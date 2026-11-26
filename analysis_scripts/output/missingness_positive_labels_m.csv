@@ -1,0 +1,27 @@
+,column,label,fn_missing_rate,tp_missing_rate,diff,p_value,test,p_adjusted,significant
+0,Age,Age,0.0,0.0,0.0,,,,False
+1,BMI,BMI,1.0,0.08,0.918,5.854038489825652e-30,chi2,0.0,True
+2,DiastolicBP,Diastolic BP,1.0,0.52,0.475,9.639167041766275e-13,chi2,0.0,True
+3,SystolicBP,Systolic BP,1.0,0.52,0.475,9.639167041766275e-13,chi2,0.0,True
+4,ALAT,ALAT,0.71,0.85,-0.146,0.058887630697382114,chi2,1.0,False
+5,ASAT,ASAT,0.74,0.85,-0.113,0.14209198704970713,chi2,1.0,False
+6,CRP,CRP,0.88,0.85,0.028,0.7966258384918765,chi2,1.0,False
+7,Cholesterol,Cholesterol,0.72,0.89,-0.168,0.023150387652818162,chi2,0.463,False
+8,GGT,GGT,0.77,0.85,-0.081,0.30612625574545765,chi2,1.0,False
+9,Glucose,Glucose,0.63,0.82,-0.189,0.019588820857246243,chi2,0.411,False
+10,HDL Cholesterol,HDL cholesterol,0.72,0.89,-0.168,0.023150387652818162,chi2,0.463,False
+11,Hemoglobine,Hemoglobin,0.67,0.74,-0.064,0.5076424336632591,chi2,1.0,False
+12,Kalium,Potassium,0.66,0.75,-0.091,0.3064969294844086,chi2,1.0,False
+13,Kreatinine,Creatinine,0.61,0.69,-0.08,0.4034309789025715,chi2,1.0,False
+14,LD,LDH,0.75,0.85,-0.102,0.18591184033291042,chi2,1.0,False
+15,LDL Cholesterol,LDL cholesterol,0.72,0.9,-0.184,0.011062227667614883,chi2,0.243,False
+16,Leucocyten,Leukocytes,0.68,0.77,-0.086,0.3314863639344813,chi2,1.0,False
+17,MCH,MCH,0.71,0.79,-0.08,0.3577037579513548,chi2,1.0,False
+18,MCHC,MCHC,0.71,0.79,-0.08,0.3577037579513548,chi2,1.0,False
+19,MCV,MCV,0.71,0.79,-0.08,0.3577037579513548,chi2,1.0,False
+20,Natrium,Sodium,0.68,0.77,-0.086,0.3314863639344813,chi2,1.0,False
+21,TSH,TSH,0.76,0.87,-0.108,0.15007648658466172,chi2,1.0,False
+22,Triglyceriden,Triglycerides,0.72,0.89,-0.168,0.023150387652818162,chi2,0.463,False
+23,Trombocyten,Platelets,0.68,0.77,-0.086,0.3314863639344813,chi2,1.0,False
+24,eGFR (CKD-EPI),eGFR (CKD-EPI),0.61,0.69,-0.08,0.4034309789025715,chi2,1.0,False
+25,ST_deviation_index_Anterior,ST deviation index (anterior),0.04,0.05,-0.006,1.0,fishers,1.0,False

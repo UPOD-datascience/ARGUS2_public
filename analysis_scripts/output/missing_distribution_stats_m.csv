@@ -1,0 +1,27 @@
+,predictor,test,pct_missing_development,pct_missing_silent,p_raw,p_adjusted,significant
+0,Age,skipped,0.0,0.0,,,False
+1,BMI,chi2,22.64,65.84,0.0,0.0,True
+2,DiastolicBP,chi2,47.65,83.6,0.0,0.0,True
+3,SystolicBP,chi2,47.39,83.6,0.0,0.0,True
+4,ALAT,chi2,71.51,75.73,0.072,0.072,False
+5,ASAT,chi2,59.22,77.98,0.0,0.0,True
+6,CRP,chi2,69.47,87.19,0.0,0.0,True
+7,Cholesterol,chi2,51.5,82.25,0.0,0.0,True
+8,GGT,chi2,59.45,77.53,0.0,0.0,True
+9,Glucose,chi2,52.09,70.79,0.0,0.0,True
+10,HDL Cholesterol,chi2,51.82,82.25,0.0,0.0,True
+11,Hemoglobine,chi2,33.39,67.87,0.0,0.0,True
+12,Kalium,chi2,37.5,69.44,0.0,0.0,True
+13,Kreatinine,chi2,31.35,65.39,0.0,0.0,True
+14,LD,chi2,60.93,78.2,0.0,0.0,True
+15,LDL Cholesterol,chi2,52.91,82.92,0.0,0.0,True
+16,Leucocyten,chi2,47.35,70.34,0.0,0.0,True
+17,MCH,chi2,51.99,73.48,0.0,0.0,True
+18,MCHC,chi2,51.86,73.26,0.0,0.0,True
+19,MCV,chi2,51.99,73.48,0.0,0.0,True
+20,Natrium,chi2,39.76,71.01,0.0,0.0,True
+21,TSH,chi2,74.4,83.37,0.0,0.0,True
+22,Triglyceriden,chi2,51.63,82.47,0.0,0.0,True
+23,Trombocyten,chi2,47.91,70.11,0.0,0.0,True
+24,eGFR (CKD-EPI),chi2,31.38,65.39,0.0,0.0,True
+25,ST_deviation_index_Anterior,chi2,22.05,3.37,0.0,0.0,True
